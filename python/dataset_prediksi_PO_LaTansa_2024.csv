@@ -1,0 +1,211 @@
+Tanggal,Produk,Harga,Jumlah_PO,Hari,Bulan,Event_Hari_Besar,Promo,Total_Pendapatan_PO
+2025-10-01,Bolu tape kecil,25000,9,Selasa,Oktober,0,tidak ada,225000
+2025-10-01,Bolu tape besar,45000,4,Selasa,Oktober,0,tidak ada,180000
+2025-10-01,Prol tape kecil,30000,2,Selasa,Oktober,0,tidak ada,60000
+2025-10-01,Prol tape besar,47000,9,Selasa,Oktober,0,tidak ada,423000
+2025-10-01,Kukis bawang,45000,12,Selasa,Oktober,0,tidak ada,540000
+2025-10-01,Rolecake kopi,35000,9,Selasa,Oktober,0,tidak ada,315000
+2025-10-01,Bolu buah naga,30000,6,Selasa,Oktober,0,tidak ada,180000
+2025-10-02,Bolu tape kecil,25000,8,Rabu,Oktober,0,tidak ada,200000
+2025-10-02,Bolu tape besar,45000,9,Rabu,Oktober,0,tidak ada,405000
+2025-10-02,Prol tape kecil,30000,7,Rabu,Oktober,0,tidak ada,210000
+2025-10-02,Prol tape besar,47000,14,Rabu,Oktober,0,tidak ada,658000
+2025-10-02,Kukis bawang,45000,6,Rabu,Oktober,0,tidak ada,270000
+2025-10-02,Rolecake kopi,35000,15,Rabu,Oktober,0,tidak ada,525000
+2025-10-02,Bolu buah naga,30000,10,Rabu,Oktober,0,tidak ada,300000
+2025-10-03,Bolu tape kecil,25000,10,Kamis,Oktober,0,tidak ada,250000
+2025-10-03,Bolu tape besar,45000,9,Kamis,Oktober,0,tidak ada,405000
+2025-10-03,Prol tape kecil,30000,7,Kamis,Oktober,0,tidak ada,210000
+2025-10-03,Prol tape besar,47000,11,Kamis,Oktober,0,tidak ada,517000
+2025-10-03,Kukis bawang,45000,7,Kamis,Oktober,0,tidak ada,315000
+2025-10-03,Rolecake kopi,35000,12,Kamis,Oktober,0,tidak ada,420000
+2025-10-03,Bolu buah naga,30000,13,Kamis,Oktober,0,tidak ada,390000
+2025-10-04,Bolu tape kecil,25000,3,Jumat,Oktober,0,tidak ada,75000
+2025-10-04,Bolu tape besar,45000,7,Jumat,Oktober,0,tidak ada,315000
+2025-10-04,Prol tape kecil,30000,10,Jumat,Oktober,0,tidak ada,300000
+2025-10-04,Prol tape besar,47000,7,Jumat,Oktober,0,tidak ada,329000
+2025-10-04,Kukis bawang,45000,7,Jumat,Oktober,0,tidak ada,315000
+2025-10-04,Rolecake kopi,35000,16,Jumat,Oktober,0,tidak ada,560000
+2025-10-04,Bolu buah naga,30000,8,Jumat,Oktober,0,tidak ada,240000
+2025-10-05,Bolu tape kecil,25000,9,Sabtu,Oktober,0,tidak ada,225000
+2025-10-05,Bolu tape besar,45000,9,Sabtu,Oktober,0,tidak ada,405000
+2025-10-05,Prol tape kecil,30000,14,Sabtu,Oktober,0,tidak ada,420000
+2025-10-05,Prol tape besar,47000,8,Sabtu,Oktober,0,tidak ada,376000
+2025-10-05,Kukis bawang,45000,4,Sabtu,Oktober,0,tidak ada,180000
+2025-10-05,Rolecake kopi,35000,7,Sabtu,Oktober,0,tidak ada,245000
+2025-10-05,Bolu buah naga,30000,9,Sabtu,Oktober,0,tidak ada,270000
+2025-10-06,Bolu tape kecil,25000,8,Minggu,Oktober,0,tidak ada,200000
+2025-10-06,Bolu tape besar,45000,6,Minggu,Oktober,0,tidak ada,270000
+2025-10-06,Prol tape kecil,30000,3,Minggu,Oktober,0,tidak ada,90000
+2025-10-06,Prol tape besar,47000,9,Minggu,Oktober,0,tidak ada,423000
+2025-10-06,Kukis bawang,45000,6,Minggu,Oktober,0,tidak ada,270000
+2025-10-06,Rolecake kopi,35000,6,Minggu,Oktober,0,tidak ada,210000
+2025-10-06,Bolu buah naga,30000,8,Minggu,Oktober,0,tidak ada,240000
+2025-10-07,Bolu tape kecil,25000,2,Senin,Oktober,0,tidak ada,50000
+2025-10-07,Bolu tape besar,45000,7,Senin,Oktober,0,tidak ada,315000
+2025-10-07,Prol tape kecil,30000,3,Senin,Oktober,0,tidak ada,90000
+2025-10-07,Prol tape besar,47000,8,Senin,Oktober,0,tidak ada,376000
+2025-10-07,Kukis bawang,45000,5,Senin,Oktober,0,tidak ada,225000
+2025-10-07,Rolecake kopi,35000,7,Senin,Oktober,0,tidak ada,245000
+2025-10-07,Bolu buah naga,30000,9,Senin,Oktober,0,tidak ada,270000
+2025-10-08,Bolu tape kecil,25000,9,Selasa,Oktober,0,tidak ada,225000
+2025-10-08,Bolu tape besar,45000,12,Selasa,Oktober,0,tidak ada,540000
+2025-10-08,Prol tape kecil,30000,8,Selasa,Oktober,0,tidak ada,240000
+2025-10-08,Prol tape besar,47000,5,Selasa,Oktober,0,tidak ada,235000
+2025-10-08,Kukis bawang,45000,11,Selasa,Oktober,0,tidak ada,495000
+2025-10-08,Rolecake kopi,35000,7,Selasa,Oktober,0,tidak ada,245000
+2025-10-08,Bolu buah naga,30000,5,Selasa,Oktober,0,tidak ada,150000
+2025-10-09,Bolu tape kecil,25000,10,Rabu,Oktober,0,tidak ada,250000
+2025-10-09,Bolu tape besar,45000,6,Rabu,Oktober,0,tidak ada,270000
+2025-10-09,Prol tape kecil,30000,3,Rabu,Oktober,0,tidak ada,90000
+2025-10-09,Prol tape besar,47000,7,Rabu,Oktober,0,tidak ada,329000
+2025-10-09,Kukis bawang,45000,14,Rabu,Oktober,0,tidak ada,630000
+2025-10-09,Rolecake kopi,35000,7,Rabu,Oktober,0,tidak ada,245000
+2025-10-09,Bolu buah naga,30000,10,Rabu,Oktober,0,tidak ada,300000
+2025-10-10,Bolu tape kecil,25000,3,Kamis,Oktober,0,tidak ada,75000
+2025-10-10,Bolu tape besar,45000,9,Kamis,Oktober,0,tidak ada,405000
+2025-10-10,Prol tape kecil,30000,4,Kamis,Oktober,0,tidak ada,120000
+2025-10-10,Prol tape besar,47000,8,Kamis,Oktober,0,tidak ada,376000
+2025-10-10,Kukis bawang,45000,6,Kamis,Oktober,0,tidak ada,270000
+2025-10-10,Rolecake kopi,35000,3,Kamis,Oktober,0,tidak ada,105000
+2025-10-10,Bolu buah naga,30000,6,Kamis,Oktober,0,tidak ada,180000
+2025-10-11,Bolu tape kecil,25000,10,Jumat,Oktober,0,tidak ada,250000
+2025-10-11,Bolu tape besar,45000,8,Jumat,Oktober,0,tidak ada,360000
+2025-10-11,Prol tape kecil,30000,9,Jumat,Oktober,0,tidak ada,270000
+2025-10-11,Prol tape besar,47000,8,Jumat,Oktober,0,tidak ada,376000
+2025-10-11,Kukis bawang,45000,9,Jumat,Oktober,0,tidak ada,405000
+2025-10-11,Rolecake kopi,35000,9,Jumat,Oktober,0,tidak ada,315000
+2025-10-11,Bolu buah naga,30000,10,Jumat,Oktober,0,tidak ada,300000
+2025-10-12,Bolu tape kecil,25000,3,Sabtu,Oktober,0,tidak ada,75000
+2025-10-12,Bolu tape besar,45000,9,Sabtu,Oktober,0,tidak ada,405000
+2025-10-12,Prol tape kecil,30000,8,Sabtu,Oktober,0,tidak ada,240000
+2025-10-12,Prol tape besar,47000,11,Sabtu,Oktober,0,tidak ada,517000
+2025-10-12,Kukis bawang,45000,9,Sabtu,Oktober,0,tidak ada,405000
+2025-10-12,Rolecake kopi,35000,11,Sabtu,Oktober,0,tidak ada,385000
+2025-10-12,Bolu buah naga,30000,5,Sabtu,Oktober,0,tidak ada,150000
+2025-10-13,Bolu tape kecil,25000,7,Minggu,Oktober,0,tidak ada,175000
+2025-10-13,Bolu tape besar,45000,8,Minggu,Oktober,0,tidak ada,360000
+2025-10-13,Prol tape kecil,30000,4,Minggu,Oktober,0,tidak ada,120000
+2025-10-13,Prol tape besar,47000,12,Minggu,Oktober,0,tidak ada,564000
+2025-10-13,Kukis bawang,45000,3,Minggu,Oktober,0,tidak ada,135000
+2025-10-13,Rolecake kopi,35000,16,Minggu,Oktober,0,tidak ada,560000
+2025-10-13,Bolu buah naga,30000,9,Minggu,Oktober,0,tidak ada,270000
+2025-10-14,Bolu tape kecil,25000,6,Senin,Oktober,0,tidak ada,150000
+2025-10-14,Bolu tape besar,45000,13,Senin,Oktober,0,tidak ada,585000
+2025-10-14,Prol tape kecil,30000,13,Senin,Oktober,0,tidak ada,390000
+2025-10-14,Prol tape besar,47000,7,Senin,Oktober,0,tidak ada,329000
+2025-10-14,Kukis bawang,45000,8,Senin,Oktober,0,tidak ada,360000
+2025-10-14,Rolecake kopi,35000,5,Senin,Oktober,0,tidak ada,175000
+2025-10-14,Bolu buah naga,30000,5,Senin,Oktober,0,tidak ada,150000
+2025-10-15,Bolu tape kecil,25000,13,Selasa,Oktober,0,tidak ada,325000
+2025-10-15,Bolu tape besar,45000,7,Selasa,Oktober,0,tidak ada,315000
+2025-10-15,Prol tape kecil,30000,9,Selasa,Oktober,0,tidak ada,270000
+2025-10-15,Prol tape besar,47000,6,Selasa,Oktober,0,tidak ada,282000
+2025-10-15,Kukis bawang,45000,8,Selasa,Oktober,0,tidak ada,360000
+2025-10-15,Rolecake kopi,35000,6,Selasa,Oktober,0,tidak ada,210000
+2025-10-15,Bolu buah naga,30000,13,Selasa,Oktober,0,tidak ada,390000
+2025-10-16,Bolu tape kecil,25000,6,Rabu,Oktober,0,tidak ada,150000
+2025-10-16,Bolu tape besar,45000,7,Rabu,Oktober,0,tidak ada,315000
+2025-10-16,Prol tape kecil,30000,10,Rabu,Oktober,0,tidak ada,300000
+2025-10-16,Prol tape besar,47000,6,Rabu,Oktober,0,tidak ada,282000
+2025-10-16,Kukis bawang,45000,9,Rabu,Oktober,0,tidak ada,405000
+2025-10-16,Rolecake kopi,35000,9,Rabu,Oktober,0,tidak ada,315000
+2025-10-16,Bolu buah naga,30000,4,Rabu,Oktober,0,tidak ada,120000
+2025-10-17,Bolu tape kecil,25000,4,Kamis,Oktober,0,tidak ada,100000
+2025-10-17,Bolu tape besar,45000,10,Kamis,Oktober,0,tidak ada,450000
+2025-10-17,Prol tape kecil,30000,12,Kamis,Oktober,0,tidak ada,360000
+2025-10-17,Prol tape besar,47000,13,Kamis,Oktober,0,tidak ada,611000
+2025-10-17,Kukis bawang,45000,8,Kamis,Oktober,0,tidak ada,360000
+2025-10-17,Rolecake kopi,35000,12,Kamis,Oktober,0,tidak ada,420000
+2025-10-17,Bolu buah naga,30000,9,Kamis,Oktober,0,tidak ada,270000
+2025-10-18,Bolu tape kecil,25000,6,Jumat,Oktober,0,tidak ada,150000
+2025-10-18,Bolu tape besar,45000,9,Jumat,Oktober,0,tidak ada,405000
+2025-10-18,Prol tape kecil,30000,5,Jumat,Oktober,0,tidak ada,150000
+2025-10-18,Prol tape besar,47000,12,Jumat,Oktober,0,tidak ada,564000
+2025-10-18,Kukis bawang,45000,9,Jumat,Oktober,0,tidak ada,405000
+2025-10-18,Rolecake kopi,35000,14,Jumat,Oktober,0,tidak ada,490000
+2025-10-18,Bolu buah naga,30000,9,Jumat,Oktober,0,tidak ada,270000
+2025-10-19,Bolu tape kecil,25000,5,Sabtu,Oktober,0,tidak ada,125000
+2025-10-19,Bolu tape besar,45000,6,Sabtu,Oktober,0,tidak ada,270000
+2025-10-19,Prol tape kecil,30000,5,Sabtu,Oktober,0,tidak ada,150000
+2025-10-19,Prol tape besar,47000,4,Sabtu,Oktober,0,tidak ada,188000
+2025-10-19,Kukis bawang,45000,5,Sabtu,Oktober,0,tidak ada,225000
+2025-10-19,Rolecake kopi,35000,6,Sabtu,Oktober,0,tidak ada,210000
+2025-10-19,Bolu buah naga,30000,12,Sabtu,Oktober,0,tidak ada,360000
+2025-10-20,Bolu tape kecil,25000,6,Minggu,Oktober,0,tidak ada,150000
+2025-10-20,Bolu tape besar,45000,5,Minggu,Oktober,0,tidak ada,225000
+2025-10-20,Prol tape kecil,30000,9,Minggu,Oktober,0,tidak ada,270000
+2025-10-20,Prol tape besar,47000,6,Minggu,Oktober,0,tidak ada,282000
+2025-10-20,Kukis bawang,45000,9,Minggu,Oktober,0,tidak ada,405000
+2025-10-20,Rolecake kopi,35000,16,Minggu,Oktober,0,tidak ada,560000
+2025-10-20,Bolu buah naga,30000,8,Minggu,Oktober,0,tidak ada,240000
+2025-10-21,Bolu tape kecil,25000,5,Senin,Oktober,0,tidak ada,125000
+2025-10-21,Bolu tape besar,45000,7,Senin,Oktober,0,tidak ada,315000
+2025-10-21,Prol tape kecil,30000,10,Senin,Oktober,0,tidak ada,300000
+2025-10-21,Prol tape besar,47000,9,Senin,Oktober,0,tidak ada,423000
+2025-10-21,Kukis bawang,45000,10,Senin,Oktober,0,tidak ada,450000
+2025-10-21,Rolecake kopi,35000,7,Senin,Oktober,0,tidak ada,245000
+2025-10-21,Bolu buah naga,30000,9,Senin,Oktober,0,tidak ada,270000
+2025-10-22,Bolu tape kecil,25000,8,Selasa,Oktober,0,tidak ada,200000
+2025-10-22,Bolu tape besar,45000,10,Selasa,Oktober,0,tidak ada,450000
+2025-10-22,Prol tape kecil,30000,14,Selasa,Oktober,0,tidak ada,420000
+2025-10-22,Prol tape besar,47000,4,Selasa,Oktober,0,tidak ada,188000
+2025-10-22,Kukis bawang,45000,9,Selasa,Oktober,0,tidak ada,405000
+2025-10-22,Rolecake kopi,35000,11,Selasa,Oktober,0,tidak ada,385000
+2025-10-22,Bolu buah naga,30000,10,Selasa,Oktober,0,tidak ada,300000
+2025-10-23,Bolu tape kecil,25000,7,Rabu,Oktober,0,tidak ada,175000
+2025-10-23,Bolu tape besar,45000,6,Rabu,Oktober,0,tidak ada,270000
+2025-10-23,Prol tape kecil,30000,7,Rabu,Oktober,0,tidak ada,210000
+2025-10-23,Prol tape besar,47000,9,Rabu,Oktober,0,tidak ada,423000
+2025-10-23,Kukis bawang,45000,8,Rabu,Oktober,0,tidak ada,360000
+2025-10-23,Rolecake kopi,35000,12,Rabu,Oktober,0,tidak ada,420000
+2025-10-23,Bolu buah naga,30000,9,Rabu,Oktober,0,tidak ada,270000
+2025-10-24,Bolu tape kecil,25000,7,Kamis,Oktober,0,tidak ada,175000
+2025-10-24,Bolu tape besar,45000,6,Kamis,Oktober,0,tidak ada,270000
+2025-10-24,Prol tape kecil,30000,9,Kamis,Oktober,0,tidak ada,270000
+2025-10-24,Prol tape besar,47000,9,Kamis,Oktober,0,tidak ada,423000
+2025-10-24,Kukis bawang,45000,8,Kamis,Oktober,0,tidak ada,360000
+2025-10-24,Rolecake kopi,35000,4,Kamis,Oktober,0,tidak ada,140000
+2025-10-24,Bolu buah naga,30000,4,Kamis,Oktober,0,tidak ada,120000
+2025-10-25,Bolu tape kecil,25000,6,Jumat,Oktober,0,tidak ada,150000
+2025-10-25,Bolu tape besar,45000,8,Jumat,Oktober,0,tidak ada,360000
+2025-10-25,Prol tape kecil,30000,3,Jumat,Oktober,0,tidak ada,90000
+2025-10-25,Prol tape besar,47000,5,Jumat,Oktober,0,tidak ada,235000
+2025-10-25,Kukis bawang,45000,8,Jumat,Oktober,0,tidak ada,360000
+2025-10-25,Rolecake kopi,35000,6,Jumat,Oktober,0,tidak ada,210000
+2025-10-25,Bolu buah naga,30000,7,Jumat,Oktober,0,tidak ada,210000
+2025-10-26,Bolu tape kecil,25000,6,Sabtu,Oktober,0,tidak ada,150000
+2025-10-26,Bolu tape besar,45000,8,Sabtu,Oktober,0,tidak ada,360000
+2025-10-26,Prol tape kecil,30000,8,Sabtu,Oktober,0,tidak ada,240000
+2025-10-26,Prol tape besar,47000,11,Sabtu,Oktober,0,tidak ada,517000
+2025-10-26,Kukis bawang,45000,9,Sabtu,Oktober,0,tidak ada,405000
+2025-10-26,Rolecake kopi,35000,17,Sabtu,Oktober,0,tidak ada,595000
+2025-10-26,Bolu buah naga,30000,11,Sabtu,Oktober,0,tidak ada,330000
+2025-10-27,Bolu tape kecil,25000,6,Minggu,Oktober,0,tidak ada,150000
+2025-10-27,Bolu tape besar,45000,8,Minggu,Oktober,0,tidak ada,360000
+2025-10-27,Prol tape kecil,30000,5,Minggu,Oktober,0,tidak ada,150000
+2025-10-27,Prol tape besar,47000,9,Minggu,Oktober,0,tidak ada,423000
+2025-10-27,Kukis bawang,45000,11,Minggu,Oktober,0,tidak ada,495000
+2025-10-27,Rolecake kopi,35000,12,Minggu,Oktober,0,tidak ada,420000
+2025-10-27,Bolu buah naga,30000,7,Minggu,Oktober,0,tidak ada,210000
+2025-10-28,Bolu tape kecil,25000,4,Senin,Oktober,0,tidak ada,100000
+2025-10-28,Bolu tape besar,45000,5,Senin,Oktober,0,tidak ada,225000
+2025-10-28,Prol tape kecil,30000,6,Senin,Oktober,0,tidak ada,180000
+2025-10-28,Prol tape besar,47000,14,Senin,Oktober,0,tidak ada,658000
+2025-10-28,Kukis bawang,45000,10,Senin,Oktober,0,tidak ada,450000
+2025-10-28,Rolecake kopi,35000,8,Senin,Oktober,0,tidak ada,280000
+2025-10-28,Bolu buah naga,30000,9,Senin,Oktober,0,tidak ada,270000
+2025-10-29,Bolu tape kecil,25000,7,Selasa,Oktober,0,tidak ada,175000
+2025-10-29,Bolu tape besar,45000,14,Selasa,Oktober,0,tidak ada,630000
+2025-10-29,Prol tape kecil,30000,9,Selasa,Oktober,0,tidak ada,270000
+2025-10-29,Prol tape besar,47000,5,Selasa,Oktober,0,tidak ada,235000
+2025-10-29,Kukis bawang,45000,9,Selasa,Oktober,0,tidak ada,405000
+2025-10-29,Rolecake kopi,35000,6,Selasa,Oktober,0,tidak ada,210000
+2025-10-29,Bolu buah naga,30000,8,Selasa,Oktober,0,tidak ada,240000
+2025-10-30,Bolu tape kecil,25000,9,Rabu,Oktober,0,tidak ada,225000
+2025-10-30,Bolu tape besar,45000,9,Rabu,Oktober,0,tidak ada,405000
+2025-10-30,Prol tape kecil,30000,6,Rabu,Oktober,0,tidak ada,180000
+2025-10-30,Prol tape besar,47000,5,Rabu,Oktober,0,tidak ada,235000
+2025-10-30,Kukis bawang,45000,20,Rabu,Oktober,0,tidak ada,900000
+2025-10-30,Rolecake kopi,35000,4,Rabu,Oktober,0,tidak ada,140000
+2025-10-30,Bolu buah naga,30000,6,Rabu,Oktober,0,tidak ada,180000
