@@ -104,9 +104,12 @@
                                         Konfirmasi
                                     </button>
                                 </template>
+                                @if ($userRole !== 'admin' || $fitur!== 'pemesanan')
+                                    
                                 <template x-if="row.status_konfirmasi !== 'pending'">
                                     <span class="text-gray-500 dark:text-gray-400 text-xs italic">Telah disetujui</span>
                                 </template>
+                                @endif
                             @elseif($konfirmasi == 'update')
                                 {{-- Hapus <template>, langsung <a> supaya muncul --}}
                                 <a :href="`{{ route($fitur.'.edit', ['id' => '__ID__']) }}`.replace('__ID__', row[idField])"

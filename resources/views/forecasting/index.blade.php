@@ -64,7 +64,10 @@
                     Rekomendasi Produksi Besok (H+1)
                 </h2>
                 <p class="text-sm text-gray-500 mb-4">
-                    Prediksi untuk tanggal: <span class="font-bold text-amber-700">{{ $tomorrow_label }}</span>
+                    Prediksi untuk tanggal: 
+                    <span class="font-bold text-amber-700">
+                        {{ \Carbon\Carbon::tomorrow()->format('d-m-Y') }}
+                    </span>
                 </p>
 
                 <table class="min-w-full divide-y divide-gray-200">
@@ -203,7 +206,7 @@
         }
     });
 
-    const apiKey = "AIzaSyA78t0JLTp-PH4w1RzZc-xazjf2_pCFXsU";
+    const apiKey = "";
     const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-09-2025:generateContent?key=${apiKey}`;
     const adviceButton = document.getElementById('adviceButton');
     const loadingSpinner = document.getElementById('loadingSpinner');
