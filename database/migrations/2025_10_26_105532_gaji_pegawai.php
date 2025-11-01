@@ -15,8 +15,6 @@ return new class extends Migration
             $table->date('tanggal_input');
             $table->timestamps();
 
-            // Jika kamu punya relasi dengan tabel pegawai/user
-            // ubah sesuai nama tabelnya
             $table->foreign('id_pegawai')->references('id')->on('users')->onDelete('cascade');
         });
     }

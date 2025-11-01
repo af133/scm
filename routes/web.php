@@ -10,6 +10,7 @@ use App\Http\Controllers\{
     Supplier,
     Produks,
     Pemesanans,
+    Dashboard,
     Gaji,
     Akumulasi,
     ForecastingController,
@@ -39,7 +40,7 @@ Route::middleware(['guest'])->group(function () {
 Route::middleware(['auth'])->group(function () {
 
     // Dashboard
-    Route::get('/dashboard', fn() => view('dashboard'))->name('dashboard');
+    Route::get('/dashboard', [Dashboard::class,'index'])->name('dashboard');
 
     /*
     |-------------------------------------------

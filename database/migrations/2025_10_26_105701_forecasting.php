@@ -13,16 +13,11 @@ return new class extends Migration
     {Schema::create('forecasting', function (Blueprint $table) {
     $table->id('id_forecasting');
     $table->date('tanggal_prediksi');
-
-    // gunakan unsignedBigInteger manual, jangan constrained()
     $table->unsignedBigInteger('id_produk');
-
     $table->float('jumlah_prediksi');
     $table->timestamps();
-
-    // definisikan foreign key manual
     $table->foreign('id_produk')
-          ->references('id_produk') // sesuaikan dengan PK di tabel produk
+          ->references('id_produk')
           ->on('produk')
           ->onDelete('cascade');
 });
