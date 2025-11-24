@@ -39,7 +39,7 @@
             <input type="password" name="password_confirmation" class="w-full border rounded px-3 py-2">
         </div>
 
-        <button type="submit" class="bg-amber-600 text-white px-4 py-2 rounded hover:bg-amber-700">Simpan</button>
+        <button type="submit" class="bg-green-600 text-white px-4 py-2 rounded hover:bg-green-700">Simpan</button>
     </form>
 </div>
 @endsection

@@ -13,11 +13,11 @@
     
     
     {{-- Tombol Tambah Produk --}}
-    @include('components.tombol-tambah-supply',['fitur'=>'pemesanan'])
+    @include('components.tombol-tambah-supply',['fitur'=>'pemesanan','role'=>$userRole])
 
     {{-- Tabel Produk --}}
     <x-table 
-        :headers="['Nama Pelanggan','No Telp','Tanggal Pemesanan','Barang Dibeli','Total Harga','Status Pemesanan']"
+        :headers="['Nama Pelanggan','No Telp','Tanggal Pemesanan','Barang Dibeli','Total Harga']"
         :rows="$barang"
         :userRole="$userRole"
         :konfirmasi="$userRole == 'admin' ? 'konfirmasi' : null"

@@ -140,7 +140,7 @@ class ForecastingController extends Controller
 
     private function callForecastAPI($data, $produkId)
     {
-        $apiUrl = '';
+        $apiUrl = 'http://pesonahacker123.pythonanywhere.com/predict';
         try {
             $response = Http::timeout(15)->post($apiUrl, $data);
             if ($response->successful() && isset($response->json()['prediksi'])) {

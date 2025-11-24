@@ -12,9 +12,7 @@
     @endif
 
     {{-- Tombol Tambah Gaji --}}
-    @include('components.tombol-tambah-supply',['fitur'=>'gaji'])
-
-    {{-- Tabel Gaji --}}
+    @include('components.tombol-tambah-supply',['fitur'=>'gaji','role'=>$userRole   ])
     <x-table 
         :headers="['Nama Pegawai','Jumlah Gaji','Tanggal Input',]"
         :rows="$gaji"

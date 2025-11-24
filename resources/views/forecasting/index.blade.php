@@ -2,14 +2,14 @@
 
 @section('content')
 <div class="max-w-6xl mx-auto p-8 bg-gray-50 min-h-screen font-sans">
-    <h1 class="text-4xl font-extrabold mb-8 text-gray-800 border-b-4 border-amber-500 pb-3">
+    <h1 class="text-4xl font-extrabold mb-8 text-gray-800 border-b-4 border-green-500 pb-3">
         Dashboard Prediksi PO Harian
     </h1>
 
     <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
         <div class="lg:col-span-2 space-y-8">
             <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
-                <div class="bg-white p-6 rounded-xl shadow-lg border-t-4 border-amber-500 transition hover:shadow-xl">
+                <div class="bg-white p-6 rounded-xl shadow-lg border-t-4 border-green-500 transition hover:shadow-xl">
                     <p class="text-sm font-medium text-gray-500">Total PO Minggu Ini</p>
                     <p class="text-3xl font-bold text-gray-800 mt-1">{{ number_format($total_po_minggu_ini) }}</p>
                     <p class="text-xs text-gray-400 mt-2">Dihitung dari Senin s/d Hari Ini.</p>
@@ -29,7 +29,7 @@
             </div>
 
             <div class="bg-white p-6 rounded-xl shadow-2xl">
-                <h2 class="font-extrabold text-2xl mb-4 pb-2 text-amber-600 border-b border-gray-100">
+                <h2 class="font-extrabold text-2xl mb-4 pb-2 text-green-600 border-b border-gray-100">
                     Total Tren PO Aktual & Prediksi (Semua Produk)
                 </h2>
                 <div class="relative h-96">
@@ -60,28 +60,28 @@
 
         <div class="lg:col-span-1">
             <div class="bg-white p-6 rounded-xl shadow-2xl h-full">
-                <h2 class="font-extrabold text-2xl mb-4 pb-2 text-amber-600 border-b border-gray-100">
+                <h2 class="font-extrabold text-2xl mb-4 pb-2 text-green-600 border-b border-gray-100">
                     Rekomendasi Produksi Besok (H+1)
                 </h2>
                 <p class="text-sm text-gray-500 mb-4">
                     Prediksi untuk tanggal: 
-                    <span class="font-bold text-amber-700">
+                    <span class="font-bold text-green-700">
                         {{ \Carbon\Carbon::tomorrow()->format('d-m-Y') }}
                     </span>
                 </p>
 
                 <table class="min-w-full divide-y divide-gray-200">
                     <thead>
-                        <tr class="bg-amber-100">
-                            <th class="px-4 py-3 text-left text-xs font-bold text-amber-800 uppercase tracking-wider rounded-tl-lg">Produk</th>
-                            <th class="px-4 py-3 text-right text-xs font-bold text-amber-800 uppercase tracking-wider rounded-tr-lg">Prediksi PO</th>
+                        <tr class="bg-green-100">
+                            <th class="px-4 py-3 text-left text-xs font-bold text-green-800 uppercase tracking-wider rounded-tl-lg">Produk</th>
+                            <th class="px-4 py-3 text-right text-xs font-bold text-green-800 uppercase tracking-wider rounded-tr-lg">Prediksi PO</th>
                         </tr>
                     </thead>
                     <tbody class="divide-y divide-gray-200">
                         @forelse($prediksi_list as $p)
-                            <tr class="hover:bg-amber-50 transition duration-150">
+                            <tr class="hover:bg-green-50 transition duration-150">
                                 <td class="px-4 py-3 whitespace-nowrap text-sm font-medium text-gray-900">{{ $p['produk'] }}</td>
-                                <td class="px-4 py-3 whitespace-nowrap text-base text-right font-extrabold text-amber-700">{{ $p['prediksi'] }}</td>
+                                <td class="px-4 py-3 whitespace-nowrap text-base text-right font-extrabold text-green-700">{{ $p['prediksi'] }}</td>
                             </tr>
                         @empty
                             <tr>
@@ -206,7 +206,7 @@
         }
     });
 
-    const apiKey = "";
+    const apiKey = "AIzaSyA78t0JLTp-PH4w1RzZc-xazjf2_pCFXsU";
     const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-09-2025:generateContent?key=${apiKey}`;
     const adviceButton = document.getElementById('adviceButton');
     const loadingSpinner = document.getElementById('loadingSpinner');

@@ -3,11 +3,11 @@
 @section('content')
 <div class="min-h-screen flex items-center justify-center bg-gray-50 p-4 sm:p-8">
     <div class="w-full max-w-lg">
-        <div class="bg-white p-8 md:p-10 rounded-3xl shadow-2xl shadow-amber-200/50 border border-gray-100">
+        <div class="bg-white p-8 md:p-10 rounded-3xl shadow-2xl shadow-green-200/50 border border-gray-100">
             
             {{-- Header --}}
             <div class="text-center mb-10">
-                <h1 class="text-3xl font-extrabold text-amber-800 tracking-tight">Tambah Produk Baru</h1>
+                <h1 class="text-3xl font-extrabold text-green-800 tracking-tight">Tambah Produk Baru</h1>
                 <p class="text-gray-500 mt-2">Masukkan rincian untuk produk yang akan dijual, termasuk produk titipan.</p>
             </div>
 
@@ -17,7 +17,7 @@
                 {{-- Status Titipan --}}
                 <div class="relative">
                     <label for="status_titipan" class="block text-xs font-semibold text-gray-600 uppercase mb-1">Status Titipan</label>
-                    <select id="status_titipan" name="status_titipan" required class="select-custom w-full px-4 py-2.5 border rounded-xl bg-gray-50 appearance-none focus:ring-2 focus:ring-amber-500 focus:border-amber-500 text-base">
+                    <select id="status_titipan" name="status_titipan" required class="select-custom w-full px-4 py-2.5 border rounded-xl bg-gray-50 appearance-none focus:ring-2 focus:ring-green-500 focus:border-green-500 text-base">
                         <option value="" disabled selected>-- Pilih Status (Wajib) --</option>
                         <option value="ya">Ya (Produk dari Supply)</option>
                         <option value="tidak">Tidak (Produk Buatan Sendiri)</option>
@@ -27,7 +27,7 @@
                 {{-- Pilih Supply --}}
                 <div class="relative hidden" id="supplyField">
                     <label for="id_supply" class="block text-xs font-semibold text-gray-600 uppercase mb-1">Pilih Barang Titipan (Supply)</label>
-                    <select id="id_supply" name="id_supply" class="select-custom w-full px-4 py-2.5 border rounded-xl bg-gray-50 appearance-none focus:ring-2 focus:ring-amber-500 focus:border-amber-500 text-base">
+                    <select id="id_supply" name="id_supply" class="select-custom w-full px-4 py-2.5 border rounded-xl bg-gray-50 appearance-none focus:ring-2 focus:ring-green-500 focus:border-green-500 text-base">
                         <option value="">-- Pilih Supply --</option>
                         @foreach ($supply as $s)
                             <option value="{{ $s->id_supply }}"
@@ -81,7 +81,7 @@
 
                 {{-- Tombol Simpan --}}
                 <div class="pt-4">
-                    <button type="submit" class="w-full flex justify-center items-center py-3 px-4 rounded-xl shadow-lg text-lg font-bold text-white bg-amber-600 hover:bg-amber-700 transition duration-300">
+                    <button type="submit" class="w-full flex justify-center items-center py-3 px-4 rounded-xl shadow-lg text-lg font-bold text-white bg-green-600 hover:bg-green-700 transition duration-300">
                         Simpan Produk
                     </button>
                 </div>

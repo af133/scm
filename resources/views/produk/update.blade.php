@@ -3,11 +3,11 @@
 @section('content')
 <div class="min-h-screen flex items-center justify-center bg-gray-50 p-2">
     <div class="w-full max-w-4xl">
-        <div class="bg-white p-6 md:p-8 rounded-xl shadow-lg border border-amber-100">
+        <div class="bg-white p-6 md:p-8 rounded-xl shadow-lg border border-green-100">
 
             {{-- Header --}}
             <div class="text-center mb-6">
-                <h1 class="text-2xl font-bold text-amber-800">Edit Data Produk</h1>
+                <h1 class="text-2xl font-bold text-green-800">Edit Data Produk</h1>
                 <p class="text-gray-500 text-sm mt-1">Perbarui data produk yang sudah ada</p>
             </div>
 
@@ -24,7 +24,7 @@
                         <input type="text" name="nama_produk" id="nama_produk"
                                value="{{ old('nama_produk', $produk->nama_produk) }}"
                                required
-                               class="w-full px-3 py-2 border border-gray-300 rounded-md focus:ring-1 focus:ring-amber-500 focus:border-amber-500 text-sm"
+                               class="w-full px-3 py-2 border border-gray-300 rounded-md focus:ring-1 focus:ring-green-500 focus:border-green-500 text-sm"
                                placeholder="Cth: Tepung Terigu Segitiga Biru">
                     </div>
 
@@ -35,7 +35,7 @@
                                value="{{ old('stok', $produk->stok) }}"
                                min="0"
                                required
-                               class="w-full px-3 py-2 border border-gray-300 rounded-md focus:ring-1 focus:ring-amber-500 focus:border-amber-500 text-sm">
+                               class="w-full px-3 py-2 border border-gray-300 rounded-md focus:ring-1 focus:ring-green-500 focus:border-green-500 text-sm">
                     </div>
 
                     {{-- Harga --}}
@@ -46,7 +46,7 @@
                                step="0.01"
                                min="0"
                                required
-                               class="w-full px-3 py-2 border border-gray-300 rounded-md focus:ring-1 focus:ring-amber-500 focus:border-amber-500 text-sm">
+                               class="w-full px-3 py-2 border border-gray-300 rounded-md focus:ring-1 focus:ring-green-500 focus:border-green-500 text-sm">
                     </div>
 
                     {{-- Promo --}}
@@ -55,7 +55,7 @@
                         <input type="number" name="promo" id="promo"
                                value="{{ old('promo', $produk->promo) }}"
                                min="0" max="100"
-                               class="w-full px-3 py-2 border border-gray-300 rounded-md focus:ring-1 focus:ring-amber-500 focus:border-amber-500 text-sm"
+                               class="w-full px-3 py-2 border border-gray-300 rounded-md focus:ring-1 focus:ring-green-500 focus:border-green-500 text-sm"
                                placeholder="Contoh: 20 (untuk diskon 20%)">
                         <p class="text-xs text-gray-500 mt-1">Kosongkan jika tidak ada promo.</p>
                     </div>
@@ -63,7 +63,7 @@
                     {{-- Supply --}}
                     <div class="md:col-span-2">
                         <label for="id_supply" class="block text-sm font-medium text-gray-700 mb-1">Supply</label>
-                        <select name="id_supply" id="id_supply" class="select2 w-full px-3 py-2 border border-gray-300 rounded-md focus:ring-1 focus:ring-amber-500 focus:border-amber-500 text-sm">
+                        <select name="id_supply" id="id_supply" class="select2 w-full px-3 py-2 border border-gray-300 rounded-md focus:ring-1 focus:ring-green-500 focus:border-green-500 text-sm">
                             <option value="" disabled>Pilih Supply</option>
                             @foreach ($supply as $s)
                                 <option value="{{ $s->id_supply }}" {{ $s->id_supply == $produk->id_supply ? 'selected' : '' }}
@@ -87,12 +87,12 @@
                     {{-- Status Konfirmasi --}}
                     <div class="md:col-span-2">
                         <label class="block text-sm font-medium text-gray-700 mb-1">Status Konfirmasi</label>
-                        <div class="flex items-center space-x-2 p-2 bg-amber-50 border border-amber-200 rounded-md">
-                            <svg class="w-4 h-4 text-amber-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <div class="flex items-center space-x-2 p-2 bg-green-50 border border-green-200 rounded-md">
+                            <svg class="w-4 h-4 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" 
                                       d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
                             </svg>
-                            <span class="text-xs font-medium text-amber-700 capitalize">
+                            <span class="text-xs font-medium text-green-700 capitalize">
                                 {{ $produk->status_konfirmasi }}
                             </span>
                         </div>
@@ -102,7 +102,7 @@
                 {{-- Tombol Simpan --}}
                 <div class="pt-3">
                     <button type="submit"
-                            class="w-full py-2.5 rounded-md shadow text-sm font-semibold text-white bg-amber-600 hover:bg-amber-700 focus:outline-none focus:ring-2 focus:ring-offset-1 focus:ring-amber-500 transition duration-200">
+                            class="w-full py-2.5 rounded-md shadow text-sm font-semibold text-white bg-green-600 hover:bg-green-700 focus:outline-none focus:ring-2 focus:ring-offset-1 focus:ring-green-500 transition duration-200">
                         Simpan Perubahan
                     </button>
                 </div>

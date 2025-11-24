@@ -27,7 +27,8 @@ class Gaji extends Controller
             'bulan' => $item->bulan,
             'jumlah_gaji' => $item->jumlah_gaji,
             'tanggal_input' => $item->tanggal_input->format('Y-m-d'),
-            'id_gaji' => $item->id_gaji,
+            'id_pegawai' => $item->id_pegawai,
+            'id_gaji' => $item->id,
         ]);
 
         return view('gaji.index', [
@@ -77,7 +78,7 @@ class Gaji extends Controller
         return redirect()->route('gaji.index')->with('status', 'Gaji berhasil ditambahkan!');
     }
 
-    public function edit($id)
+    public function edit(Request $request, $id)
     {
         $gaji = GajiPegawai::with('pegawai')->findOrFail($id);
 

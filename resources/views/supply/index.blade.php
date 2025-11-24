@@ -11,7 +11,9 @@
             <button onclick="this.parentElement.remove()" class="text-sm text-gray-600 hover:text-gray-800 ml-4">✕</button>
         </div>
     @endif
-    @include('components.tombol-tambah-supply',['fitur'=>'supply'])
+    @include('components.tombol-tambah-supply',['fitur'=>'supply','role'=>$userRole])
+
+    {{-- Tabel Pemasok --}}
   <x-table 
     :headers="['Gambar','Nama','Jumlah','Tanggal','Jenis Barang','Nama Supplier','Status Konfirmasi']"
     :rows="$rows"

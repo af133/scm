@@ -2,11 +2,11 @@
 
     {{-- Fungsi Helper untuk Styling Aktif --}}
     @php
-        // Warna Amber: Lebih modern dan konsisten
-        $activeClass = 'bg-amber-600 text-white shadow-lg dark:bg-amber-700/80 transform scale-[1.02]'; 
-        $defaultClass = 'text-gray-700 dark:text-gray-300 hover:bg-amber-50 dark:hover:bg-amber-700/30';
+        // Warna green: Lebih modern dan konsisten
+        $activeClass = 'bg-green-600 text-white shadow-lg dark:bg-green-700/80 transform scale-[1.02]'; 
+        $defaultClass = 'text-gray-700 dark:text-gray-300 hover:bg-green-50 dark:hover:bg-green-700/30';
         $activeIconClass = 'text-white dark:text-white';
-        $defaultIconClass = 'text-gray-500 dark:text-gray-400 group-hover:text-amber-600 dark:group-hover:text-amber-300';
+        $defaultIconClass = 'text-gray-500 dark:text-gray-400 group-hover:text-green-600 dark:group-hover:text-green-300';
     @endphp
 
     {{-- 1. Dashboard --}}
@@ -68,12 +68,12 @@
         </a>
     </li>
     
+    @if(auth()->user()->role === 'admin')
     ---
 
     <h3 class="text-xs font-semibold uppercase text-gray-500 dark:text-gray-400 mt-4 mb-2 ms-3">Keuangan & Analisis</h3>
 
     {{-- 8. Akumulasi Transaksi (Hanya Admin) --}}
-    @if(auth()->user()->role === 'admin')
         @php $isActive = request()->routeIs('akumulasi.*'); @endphp
         <li>
             <a href="{{ route('akumulasi.index') }}" class="flex items-center p-3 rounded-xl group transition duration-200 ease-in-out {{ $isActive ? $activeClass : $defaultClass }}">
@@ -86,20 +86,19 @@
     @endif
 
     {{-- 9. Forecasting --}}
-    @php $isActive = request()->routeIs('forecasting'); @endphp
-    <li>
-        <a href="{{ route('forecasting.index') }}" class="flex items-center p-3 rounded-xl group transition duration-200 ease-in-out {{ $isActive ? $activeClass : $defaultClass }}">
-            <svg class="w-5 h-5 transition duration-200 {{ $isActive ? $activeIconClass : $defaultIconClass }}" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 12l3-3 3 3 4-4M18 21V5M6 21v-4M12 21v-8"/>
-            </svg>
-            <span class="ms-3">Forecasting</span>
-        </a>
-    </li>
+    @if (auth()->user()->role === 'admin')
+        
+        @php $isActive = request()->routeIs('forecasting'); @endphp
+        <li>
+            <a href="{{ route('forecasting.index') }}" class="flex items-center p-3 rounded-xl group transition duration-200 ease-in-out {{ $isActive ? $activeClass : $defaultClass }}">
+                <svg class="w-5 h-5 transition duration-200 {{ $isActive ? $activeIconClass : $defaultIconClass }}" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 12l3-3 3 3 4-4M18 21V5M6 21v-4M12 21v-8"/>
+                </svg>
+                <span class="ms-3">Forecasting</span>
+            </a>
+        </li>
+    @endif
     
-    ---
-
-    <h3 class="text-xs font-semibold uppercase text-gray-500 dark:text-gray-400 mt-4 mb-2 ms-3">Administrasi</h3>
-
     {{-- 6. Manajemen Gaji (Hanya Admin) --}}
     @if(auth()->user()->role === 'admin')
         @php $isActive = request()->routeIs('gaji.*'); @endphp

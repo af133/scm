@@ -21,7 +21,7 @@
         {{-- Pilih Pegawai --}}
         <div>
             <label class="block mb-1 font-semibold">Pegawai</label>
-            <select name="id_pegawai" class="w-full border border-gray-300 rounded px-4 py-2 focus:ring-amber-500 focus:border-amber-500">
+            <select name="id_pegawai" class="w-full border border-gray-300 rounded px-4 py-2 focus:ring-green-500 focus:border-green-500">
                 <option value="">-- Pilih Pegawai --</option>
                 @foreach ($pegawai as $p)
                     <option value="{{ $p->id }}" {{ old('id_pegawai') == $p->id ? 'selected' : '' }}>{{ $p->name }}</option>
@@ -33,7 +33,7 @@
         <div>
             <label class="block mb-1 font-semibold">Tanggal Gaji</label>
             <input type="date" name="tanggal_input" 
-                   class="w-full border border-gray-300 rounded px-4 py-2 focus:ring-amber-500 focus:border-amber-500"
+                   class="w-full border border-gray-300 rounded px-4 py-2 focus:ring-green-500 focus:border-green-500"
                    value="{{ old('tanggal_input', date('Y-m-d')) }}">
         </div>
 
@@ -41,7 +41,7 @@
         <div>
             <label class="block mb-1 font-semibold">Jumlah Gaji</label>
             <input type="number" name="jumlah_gaji" 
-                   class="w-full border border-gray-300 rounded px-4 py-2 focus:ring-amber-500 focus:border-amber-500" 
+                   class="w-full border border-gray-300 rounded px-4 py-2 focus:ring-green-500 focus:border-green-500" 
                    placeholder="Masukkan jumlah gaji" 
                    value="{{ old('jumlah_gaji') }}">
         </div>
@@ -49,7 +49,7 @@
         {{-- Tombol Aksi --}}
         <div class="flex justify-end mt-4">
             <a href="{{ route('gaji.index') }}" class="px-4 py-2 rounded-lg bg-gray-300 text-gray-800 mr-2 hover:bg-gray-400">Batal</a>
-            <button type="submit" class="px-4 py-2 rounded-lg bg-amber-600 text-white hover:bg-amber-700">Simpan</button>
+            <button type="submit" class="px-4 py-2 rounded-lg bg-green-600 text-white hover:bg-green-700">Simpan</button>
         </div>
     </form>
 </div>

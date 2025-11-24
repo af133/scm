@@ -10,7 +10,6 @@ class GajiPegawai extends Model
     use HasFactory;
 
     protected $table = 'gaji_pegawai';
-    protected $primaryKey = 'id_gaji';
     protected $fillable = [
         'id_pegawai',  'jumlah_gaji', 'tanggal_input'
     ];

@@ -14,7 +14,8 @@
     
     
     {{-- Tombol Tambah Produk --}}
-    @include('components.tombol-tambah-supply',['fitur'=>'produk'])
+        
+    @include('components.tombol-tambah-supply',['fitur'=>'produk','role'=>$userRole])
 
     {{-- Tabel Produk --}}
     <x-table 
