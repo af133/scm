@@ -17,7 +17,6 @@ return new class extends Migration
             $table->string('no_telp', 100);
             $table->string('alamat', 100);
             $table->timestamp('tanggal_pemesanan')->useCurrent();
-            $table->enum('status_pemesanan', ['menunggu', 'diproses', 'dikirim', 'selesai'])->default('menunggu');
             $table->timestamps();
         });
     }

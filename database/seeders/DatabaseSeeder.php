@@ -21,9 +21,6 @@ class DatabaseSeeder extends Seeder
         PemasokSeeder::class,
         SupplySeeder::class,
         ProdukSeeder::class,
-        PemesananSeeder::class,
-        DetailPemesananSeeder::class,
-        ForecastingSeeder::class,
     ]);
 
         User::factory()->create([

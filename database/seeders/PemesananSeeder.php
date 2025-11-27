@@ -20,7 +20,6 @@ class PemesananSeeder extends Seeder
                 'no_telp' => '08123' . rand(100000, 999999),
                 'alamat' => 'Jl. Contoh No.' . rand(1, 50),
                 'tanggal_pemesanan' => $tanggal,
-                'status_pemesanan' => 'selesai',
                 'created_at' => now(),
                 'updated_at' => now(),
             ]);

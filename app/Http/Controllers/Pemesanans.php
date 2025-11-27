@@ -73,7 +73,6 @@ class Pemesanans extends Controller
             'alamat' => $request->alamat,
             'no_telp' => $request->no_telp,
             'tanggal_pemesanan' => now(),
-            'status_pemesanan' => 'menunggu',
         ]);
 
         foreach ($request->produk_id as $index => $idProduk) {
@@ -101,21 +100,7 @@ class Pemesanans extends Controller
         return redirect()->route('pemesanan.index')->with('status', 'Pemesanan berhasil dibuat!');
     }
 
-    public function ubahStatus(Request $request, $id)
-    {
-        $request->validate([
-            'status_pemesanan' => 'required|in:menunggu,diproses,dikirim,selesai',
-        ]);
-
-        $pemesanan = Pemesanan::findOrFail($id);
-        $pemesanan->update(['status_pemesanan' => $request->status_pemesanan]);
-
-        return response()->json([
-            'success' => true,
-            'status_pemesanan' => $pemesanan->status_pemesanan,
-            'message' => 'Status pemesanan berhasil diperbarui.',
-        ]);
-    }
+    
 
     public function excel()
     {

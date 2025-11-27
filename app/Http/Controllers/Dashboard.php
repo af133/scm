@@ -22,6 +22,7 @@ class Dashboard extends Controller
         $total_gaji = GajiPegawai::sum('jumlah_gaji');
         $total_supply_pending = Supply::where('status_konfirmasi', 'pending')->count();
         $total_forecast = Forecasting::sum('jumlah_prediksi');
+        $produk_habis=Produk::where('stok', '==', 0)->count();
 
         // Ambil 5 produk terakhir
         $recent_produk = Produk::latest()->take(5)->get();
@@ -38,7 +39,8 @@ class Dashboard extends Controller
             'total_supply_pending',
             'total_forecast',
             'recent_produk',
-            'recent_pemesanan'
+            'recent_pemesanan',
+            'produk_habis'
         ));
     }
 }

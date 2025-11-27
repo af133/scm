@@ -13,7 +13,7 @@ class Produks extends Controller
 {
     public function show(Request $request)
     {
-        $query = Produk::with(['supply.pemasok'])->orderBy('created_at', 'desc');
+        $query = Produk::with(['supply.pemasok'])->orderBy('harga', 'desc');
 
         if ($request->filled('search')) {
             $query->where('nama_produk', 'like', '%' . $request->search . '%');

@@ -1,3 +1,6 @@
+@php
+    use Carbon\Carbon
+@endphp
 @extends('layouts.app')
 
 @section('content')
@@ -17,9 +20,14 @@
             <h2 class="text-xl font-semibold">Pemasok</h2>
             <p class="text-2xl">{{ $total_pemasok }}</p>
         </div>
-        <div class="p-4 bg-red-500 text-white rounded shadow">
+        <div class="p-4 bg-green-500 text-white rounded shadow">
             <h2 class="text-xl font-semibold">Pemesanan</h2>
+            
             <p class="text-2xl">{{ $total_pemesanan }}</p>
+        </div>
+        <div class="p-4 bg-red-500 text-white rounded shadow">
+            <h2 class="text-xl font-semibold">Produk Yang  Habis</h2>
+            <p class="text-2xl">{{ $produk_habis}}</p>
         </div>
         <div class="p-4 bg-purple-500 text-white rounded shadow">
             <h2 class="text-xl font-semibold">Total Gaji</h2>
@@ -48,7 +56,7 @@
             <h3 class="text-2xl font-semibold mb-2">Pemesanan Terbaru</h3>
             <ul class="bg-white rounded shadow p-4">
                 @foreach($recent_pemesanan as $pemesanan)
-                    <li class="border-b py-2">{{ $pemesanan->nama_pelanggan }} - Status: {{ $pemesanan->status_pemesanan }}</li>
+                    <li class="border-b py-2">{{ $pemesanan->nama_pelanggan }} - Tanggal: {{ Carbon::parse($pemesanan->tanggal_pemesanan)->format('d-m-y') }}</li>
                 @endforeach
             </ul>
         </div>

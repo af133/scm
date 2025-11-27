@@ -14,7 +14,8 @@ class Akumulasi extends Controller
 {
     public function index(Request $request)
     {
-        $end = $request->end ? Carbon::parse($request->end) : now();
+        $end = $request->end? Carbon::parse($request->end)->addDay()
+    : now()->addDay();
         $start = $request->start ? Carbon::parse($request->start) : $end->copy()->subDays(6);
         $kategoriFilter = $request->kategori ?? 'Semua';
 
