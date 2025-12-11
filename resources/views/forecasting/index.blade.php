@@ -206,7 +206,7 @@
         }
     });
 
-    const apiKey = "AIzaSyA78t0JLTp-PH4w1RzZc-xazjf2_pCFXsU";
+    const apiKey = "..........";
     const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-09-2025:generateContent?key=${apiKey}`;
     const adviceButton = document.getElementById('adviceButton');
     const loadingSpinner = document.getElementById('loadingSpinner');
